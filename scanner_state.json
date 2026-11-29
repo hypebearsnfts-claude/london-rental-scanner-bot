@@ -7445,9 +7445,10 @@
     "https://zoopla.co.uk/to-rent/details/74781964",
     "https://zoopla.co.uk/to-rent/details/74796072",
     "https://zoopla.co.uk/to-rent/details/74841525",
-    "https://zoopla.co.uk/to-rent/details/74847737"
+    "https://zoopla.co.uk/to-rent/details/74847737",
+    "https://zoopla.co.uk/to-rent/details/74866773"
   ],
-  "last_scan_date": "2026-11-28",
+  "last_scan_date": "2026-11-29",
   "last_scan_failure_date": "",
   "sent_fingerprints": [
     "2|10500|gloucester road|queensberry-mews-west-south-kensington-sw7-bed-mews-500-pcm-jll-chelsea-knightsbridge-500-pcm-2423-beds-baths",
@@ -12460,6 +12461,8 @@
     "4|8000|queens-gate-terrace-south-kensington-london-featured-tenancy-info-000-pcm-846-queens-gate-terrace-south-kensington-london",
     "4|8000|victoria|000-per-month-000-per-month-last-updated-around-day-ago-bed-penthouse-george-wharf-sw8-sw8-george",
     "4|8000|victoria|bed-penthouse-george-wharf-sw8-sw8-george-wharf-triplex-penthouse-double-bedrooms-bathrooms-all-suite-grand-reception-room",
+    "4|8225|gloucester road|petersham-mews-london-sw7-bed-mews-233-pcm-cityscape-just-added-233-pcm-1900-beds-baths-1399-petersham",
+    "4|8250|petersham-london-sw7-bed-233-pcm",
     "4|8300|300-per-month-london",
     "4|8300|bed-flat-chiltern-nw1-london",
     "4|8300|bed-terraced-house-shorrolds-sw6-short-medium-lets-inclusive-all-bills-fully",
@@ -14452,6 +14455,7 @@
     "4|8000|8-000-per-month-1-62",
     "4|8000|melcombe-marylebone-nw1",
     "4|8000|melcombe-nw1",
+    "4|8200|petersham-sw7-4-bed-rent-8-233-pcm",
     "4|8300|4-bed-flat-chiltern-nw1",
     "4|8300|4-bed-terraced-house-donne-sw3",
     "4|8300|4-bed-terraced-house-shorrolds-sw6-short-medium",
@@ -17948,7 +17952,8 @@
     "https://zoopla.co.uk/to-rent/details/74781964",
     "https://zoopla.co.uk/to-rent/details/74796072",
     "https://zoopla.co.uk/to-rent/details/74841525",
-    "https://zoopla.co.uk/to-rent/details/74847737"
+    "https://zoopla.co.uk/to-rent/details/74847737",
+    "https://zoopla.co.uk/to-rent/details/74866773"
   ],
   "subscribers": [
     1922786763
