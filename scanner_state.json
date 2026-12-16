@@ -7451,9 +7451,11 @@
     "https://zoopla.co.uk/to-rent/details/74847737",
     "https://zoopla.co.uk/to-rent/details/74866773",
     "https://zoopla.co.uk/to-rent/details/74896922",
-    "https://zoopla.co.uk/to-rent/details/74935209"
+    "https://zoopla.co.uk/to-rent/details/74935209",
+    "https://zoopla.co.uk/to-rent/details/74980681",
+    "https://zoopla.co.uk/to-rent/details/74983820"
   ],
-  "last_scan_date": "2026-12-08",
+  "last_scan_date": "2026-12-16",
   "last_scan_failure_date": "",
   "sent_fingerprints": [
     "2|10500|gloucester road|queensberry-mews-west-south-kensington-sw7-bed-mews-500-pcm-jll-chelsea-knightsbridge-500-pcm-2423-beds-baths",
@@ -10665,6 +10667,8 @@
     "3|11925|south kensington|walton-street-kensington-and-chelsea-london-sw3-917-pcm-2750-beds-baths-reception-1403-walton-street-kensington-and",
     "3|12125|south kensington|hasker-street-chelsea-london-sw3-bed-terraced-house-133-pcm-strutt-parker-knightsbridge-belgravia-133-pcm-2800-beds",
     "3|12150|hasker-chelsea-london-sw3-bed-terraced-house-133-pcm",
+    "3|12500|south kensington|thurloe-close-south-kensington-london-sw7-bed-terraced-house-500-pcm-house-collective-500-pcm-2884-beds-baths",
+    "3|12500|thurloe-south-kensington-london-sw7-bed-terraced-house-500-pcm",
     "3|2700|chancery lane|london-bed-flat-pattison-house-se1-now-for-700-share-whatsapp-facebook-email-messenger-gmail-copy-more-options",
     "3|2700|london-bed-flat-pattison-house-se1-now-for-700-sha",
     "3|2750|kensington olympia|north-end-road-london-w14-750-pcm-634-beds-baths-reception-north-end-road-london-w14-bright-three",
@@ -10880,10 +10884,12 @@
     "3|3750|phoenix-pancras-nw1-bed-flat-750-pcm-london",
     "3|3775|lisson-grove-marylebone-london-nw1-tenancy-info-770-pcm-870-lisson-grove-marylebone-london-nw1-flat-charming-bedroom",
     "3|3800|addison-bridge-place-brook-green-london-w14-tenancy-info-800-pcm-877-addison-bridge-place-brook-green-london",
+    "3|3800|bayswater|gloucester-terrace-london-bed-maisonette-800-pcm-800-pcm-876-beds-baths-gloucester-terrace-london-this-furnished-short",
     "3|3800|crompton-court-276-brompton-road-knightsbridge-london-sw3-featured-tenancy-info-792-pcm-875-crompton-court-276-brompton",
     "3|3800|crompton-court-brompton-road-chelsea-sw3-tenancy-info-792-pcm-875-crompton-court-brompton-road-chelsea-sw3-apartment",
     "3|3800|euston-bed-flat-harrington-nw1-now-for-800-london",
     "3|3800|frampton-london-nw8-bed-flat-800-pcm",
+    "3|3800|gloucester-london-bed-maisonette-800-pcm",
     "3|3800|hall-london-bed-flat-800-pcm",
     "3|3800|holborn|millman-street-holborn-london-wc1n-bed-flat-795-pcm-century-london-central-just-added-795-pcm-875-beds",
     "3|3800|holborn|theobalds-road-london-wc1x-800-pcm-876-beds-bath-theobalds-road-london-wc1x-bed-flat-each-with-double",
@@ -13719,6 +13725,7 @@
     "3|11900|strand-covent-wc2r",
     "3|11900|walton-kensington-chelsea-sw3",
     "3|12100|hasker-chelsea-sw3-3-bed-terraced-house-rent",
+    "3|12500|thurloe-south-kensington-sw7-3-bed-terraced-house",
     "3|2700|3-bed-flat-pattison-house-se1-rent-now",
     "3|2800|3-bed-flat-townshend-nw8-lovely-two-bedroom",
     "3|2800|3-bed-flat-townshend-nw8-spacious-2-bedroom",
@@ -13798,6 +13805,7 @@
     "3|3800|3-bed-flat-stanhope-nw1-rent-now-for",
     "3|3800|euston-3-bed-flat-harrington-nw1-rent-now",
     "3|3800|frampton-nw8-3-bed-rent-3-800-pcm",
+    "3|3800|gloucester-3-bed-maisonette-rent-3-800-pcm",
     "3|3800|hall-3-bed-rent-3-800-pcm",
     "3|3800|harrison-wc1h-3-bed-rent-3-750-pcm",
     "3|3800|holford-house-wc1x-3-bed-maisonette-rent-3",
@@ -17978,7 +17986,9 @@
     "https://zoopla.co.uk/to-rent/details/74847737",
     "https://zoopla.co.uk/to-rent/details/74866773",
     "https://zoopla.co.uk/to-rent/details/74896922",
-    "https://zoopla.co.uk/to-rent/details/74935209"
+    "https://zoopla.co.uk/to-rent/details/74935209",
+    "https://zoopla.co.uk/to-rent/details/74980681",
+    "https://zoopla.co.uk/to-rent/details/74983820"
   ],
   "subscribers": [
     1922786763
